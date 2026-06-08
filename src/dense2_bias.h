@@ -1,0 +1,9 @@
+#ifndef DENSE2_BIAS_H
+#define DENSE2_BIAS_H
+
+// Shape: (10,)
+const float dense2_bias[10] = {
+  -0.04679365f,-0.01552671f,0.04664582f,-0.05698618f,0.04363427f,0.04875588f,0.00607558f,-0.00311603f,0.01146967f,-0.05444853f
+};
+
+#endif // DENSE2_BIAS_H
