@@ -1,4 +1,4 @@
-# Edge AI MNIST
+# Neuro32: Lightweight Neural Network Inference Engine for ESP32
 
 A lightweight neural network implementation for ESP32 microcontrollers that classifies handwritten digits from the MNIST dataset.
 
